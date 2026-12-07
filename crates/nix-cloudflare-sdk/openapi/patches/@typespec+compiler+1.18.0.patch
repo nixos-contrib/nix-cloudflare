@@ -1,0 +1,13 @@
+diff --git a/node_modules/@typespec/compiler/dist/src/package-manger/npm-package-download.js b/node_modules/@typespec/compiler/dist/src/package-manger/npm-package-download.js
+index 3c2cd93..4aafeba 100644
+--- a/node_modules/@typespec/compiler/dist/src/package-manger/npm-package-download.js
++++ b/node_modules/@typespec/compiler/dist/src/package-manger/npm-package-download.js
+@@ -2,7 +2,7 @@
+ // For browser-safe registry types and fetch functions, use ./npm-registry.js
+ import { createHash } from "crypto";
+ import { Readable } from "stream";
+-import { extract as tarX } from "tar/extract";
++import { extract as tarX } from "tar";
+ import { fetchPackageManifest, NpmRegistryError } from "./npm-registry.js";
+ export async function downloadPackageVersion(packageName, version, dest) {
+     const manifest = await fetchPackageManifest(packageName, version);
