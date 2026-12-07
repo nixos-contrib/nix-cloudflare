@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.12.3](https://github.com/nixos-contrib/nix-cloudflare/compare/v0.12.2...v0.12.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** override tar to 7.5.24 in openapi tooling ([5692326](https://github.com/nixos-contrib/nix-cloudflare/commit/569232616b33a94c37b26667f74a43cbbbff628e))
+* **deps:** override tar to 8.1.4 and patch compiler import ([2f03490](https://github.com/nixos-contrib/nix-cloudflare/commit/2f03490672fff88039b41d0f7bd8b1febea28e0f))
+
 ## [0.12.2](https://github.com/nixos-contrib/nix-cloudflare/compare/v0.12.1...v0.12.2) (2026-11-19)
 
 
